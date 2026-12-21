@@ -29,6 +29,42 @@ I use AI-assisted development tools to build applications, integrate pretrained 
 
 ## 🚀 Featured Projects
 
+### 📊 Salary Prediction Using Linear Regression
+
+An independently implemented supervised Machine Learning project exploring relationships between academic performance, professional experience and compensation.
+
+#### Key Implementation
+
+- Exploratory Data Analysis (EDA)
+- Data preprocessing and visualization
+- Train-test splitting
+- Linear Regression model training
+- Prediction and model evaluation
+- Regression coefficient analysis
+
+#### Model Performance
+
+| Model | Samples | Training R² | Testing R² |
+|---|---:|---:|---:|
+| CGPA vs Package | 199 | 0.8219 | 0.8249 |
+| Experience vs Salary | 300 | 0.7719 | 0.6731 |
+
+#### Technologies
+
+Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | Jupyter Notebook
+
+#### Results Visualization
+
+![Regression Analysis](https://raw.githubusercontent.com/devendrasingh-bit/linear-regression-salary-prediction/main/regression-results.png)
+
+**Development approach:** Independently implemented the original regression notebook. Additional evaluation corrections, visualizations and documentation were developed with AI assistance.
+
+[📂 View GitHub Repository](https://github.com/devendrasingh-bit/linear-regression-salary-prediction)
+
+[📓 View Original Notebook](https://github.com/devendrasingh-bit/linear-regression-salary-prediction/blob/main/Regression_new_simple.ipynb)
+
+---
+
 ### 🎙️ KIARA Voice Studio
 
 AI-powered audio and video voice conversion application using pretrained Seed-VC v2.

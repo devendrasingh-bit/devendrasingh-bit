@@ -29,6 +29,52 @@ I use AI-assisted development tools to build applications, integrate pretrained 
 
 ## 🚀 Featured Projects
 
+### 🔬 Breast Cancer Classification Using Random Forest
+
+A supervised machine learning project investigating breast tumour classification using the Wisconsin Diagnostic dataset.
+
+#### Key Implementations
+
+- Exploratory Data Analysis (EDA)
+- Statistical analysis and data preprocessing
+- Outlier detection using IQR
+- Feature correlation analysis
+- Random Forest classification
+- Stratified 5-Fold Cross-Validation
+- Confusion matrix and misclassification analysis
+- ROC-AUC and Precision-Recall curves
+- Impurity-based and permutation feature importance
+
+#### Model Performance
+
+| Evaluation Metric | Result |
+|-------------------|-------:|
+| Cross-Validation Accuracy | 95.38% |
+| Testing Accuracy | 96.49% |
+| Precision | 97.50% |
+| Recall | 92.86% |
+| F1-Score | 95.12% |
+| ROC-AUC | 0.9957 |
+| Average Precision | 0.9934 |
+
+#### Technologies
+
+Python | Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn | Jupyter Notebook
+
+#### Results Visualization
+
+![Confusion Matrix](https://raw.githubusercontent.com/devendrasingh-bit/breast-cancer-classification-random-forest/main/results/confusion.png)
+
+**Development approach:** Independently implemented the original Random Forest notebook. Extended statistical analysis, model evaluation, visualization and documentation with AI assistance.
+
+**Educational project:** This model has not undergone clinical validation.
+
+📂 [View GitHub Repository](https://github.com/devendrasingh-bit/breast-cancer-classification-random-forest)
+
+📓 [View Complete Notebook](https://github.com/devendrasingh-bit/breast-cancer-classification-random-forest/blob/main/analysis.ipynb)
+
+---
+
 ### 📊 Salary Prediction Using Linear Regression
 
 An independently implemented supervised Machine Learning project exploring relationships between academic performance, professional experience and compensation.
